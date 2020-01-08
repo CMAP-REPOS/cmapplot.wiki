@@ -10,7 +10,7 @@ _See table of contents on the right for sub-pages of this wiki!_
 
 
 ### Models/examples to borrow from, and platforms to build on:
-Goal of this project is to create something like the BBC has: https://bbc.github.io/rcookbook/
+Goal of this project is to create something like the BBC has: https://bbc.github.io/rcookbook/ ([package code](https://github.com/bbc/bbplot))
 
 Another package including themes, color palettes, etc.: https://easystats.github.io/see/ (and the [actual code](https://github.com/easystats/see))
 
