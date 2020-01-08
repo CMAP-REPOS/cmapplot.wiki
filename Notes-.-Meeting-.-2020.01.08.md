@@ -29,7 +29,7 @@
 ## Next Steps
 * Noel to send primer and instructions re GitHub installation and use. Our next meeting will be a workshop on collaborative programming
 * Matt to initiate discussion with Nancy about color palettes; Greta to be point person with Noel for working with Nancy to develop the palettes
-* Martin, Aseal, Matt to gather basic datasets that can be used to create samples of a variety of chart types (please claim and cross out as you find them: line, stacked line, bar, stacked bar, grouped bar, other?
+* Martin, Aseal, Matt to gather basic datasets that can be used to create samples of a variety of chart types (please claim and cross out as you find them: line, stacked line, bar, stacked bar, grouped bar, scatterplot, other?
 
 
 And someone at some point should figure out what license we should apply to this...
