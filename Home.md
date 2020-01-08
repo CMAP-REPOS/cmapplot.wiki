@@ -3,8 +3,16 @@ There is also a Microsoft Teams page for this project for CMAP staff.
 
 _See table of contents on the right for sub-pages of this wiki!_
 
+### General R coding guidelines
+
+* [The tidyverse style guide](https://style.tidyverse.org/index.html)
+* [R Packages](https://r-pkgs.org/) book -- a full workflow for creating, testing, sharing and maintaining an R package
+
+
 ### Models/examples to borrow from, and platforms to build on:
 Goal of this project is to create something like the BBC has: https://bbc.github.io/rcookbook/
+
+Another package including themes, color palettes, etc.: https://easystats.github.io/see/ (and the [actual code](https://github.com/easystats/see))
 
 Useful package may be ggthemr: https://www.shanelynn.ie/themes-and-colours-for-r-ggplots-with-ggthemr/
 
