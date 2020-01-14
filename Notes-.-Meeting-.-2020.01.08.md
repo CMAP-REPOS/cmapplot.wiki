@@ -28,6 +28,10 @@
 
 ## Next Steps
 * Noel to send primer and instructions re GitHub installation and use. Our next meeting will be a workshop on collaborative programming
+> You can download the GitHub Desktop app here. You should be able to install it yourselves, without needing IT to enter an admin password.
+> Please read this “Git Feature Branch Workflow” page – I think this will be the best workflow for this particular project. Larger and/or more formal software development project are better served by the additional complexity of the “Gitflow Workflow” (the next page on that guide), but for our purposes I think it is probably overkill.
+> There is a lot of other useful information for beginners in that guide, beyond just workflows, that would be very useful to know if you have time to peruse it – especially the “Beginner”, “Getting Started” and the remainder of the “Collaboration” sections. I haven’t read it in detail, but it looks like a pretty light read.
+
 * Matt to initiate discussion with Nancy about color palettes; Greta to be point person with Noel for working with Nancy to develop the palettes
 * Martin, Aseal, Matt to gather basic datasets that can be used to create samples of a variety of chart types (please claim and cross out as you find them: line, stacked line, bar, stacked bar, grouped bar, scatterplot, other?
 
