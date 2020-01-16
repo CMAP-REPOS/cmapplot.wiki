@@ -35,7 +35,7 @@
 > There is a lot of other useful information for beginners in that guide, beyond just workflows, that would be very useful to know if you have time to peruse it – especially the “Beginner”, “Getting Started” and the remainder of the “Collaboration” sections. I haven’t read it in detail, but it looks like a pretty light read.
 
 * Matt to initiate discussion with Nancy about color palettes; Greta to be point person with Noel for working with Nancy to develop the palettes
-* Martin, Aseal, Matt to gather basic datasets that can be used to create samples of a variety of chart types (please claim and cross out as you find them: line, stacked line, bar, stacked bar, grouped bar, scatterplot, other?
+* Martin, Aseal, Matt to gather basic datasets that can be used to create samples of a variety of chart types (please claim and cross out as you find them: line, stacked line, ~~bar~~, stacked bar, grouped bar, ~~grouped and stacked bar~~, scatterplot, other?
 
 
 And someone at some point should figure out what license we should apply to this...
