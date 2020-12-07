@@ -1,4 +1,10 @@
-Welcome to the **cmapplot** package wiki!
+Welcome to the **cmapplot** package wiki! Members of the cmapplot dev team use this wiki to store useful guidance and frameworks for development.
+
+### Semantic versioning, cmapplot style
+Adopted from Noel's comment [here](https://github.com/CMAP-REPOS/cmapplot/pull/100#issuecomment-740204189):
+* Major release (e.g. v2.0.0): reserved for when truly major changes are introduced, especially if they cause compatibility issues with older versions (i.e. the same code would produce different results with the two versions, or old code would no longer work). I'm not sure cmapplot will ever get to this point, unless we decide to expand it to include mapping functionality.
+* Minor release (e.g. v1.1.0): used to indicate significant new functionality. For cmapplot, I think this would be appropriate if we add a set of new geoms, for example. I think this would also be appropriate for changes to the CMAP design guidelines, where we need to overhaul the appearance of our plots.
+* Patch release (e.g. v1.0.1): bug fixes and minor new functionality. Essentially any new published version of the code that doesn't warrant a minor or major release number.
 
 ### General R coding guidelines/resources
 
